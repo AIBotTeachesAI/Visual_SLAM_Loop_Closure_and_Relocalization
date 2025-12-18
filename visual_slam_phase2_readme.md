@@ -261,18 +261,6 @@ All outputs saved to `slam_project_output_phase2/`:
 
 ---
 
-## Files
-
-| File | Description |
-|------|-------------|
-| `visual_slam_phase2.ipynb` | Main Colab notebook (standalone) |
-| `visual_slam_phase2_DETAILED_NOTES.md` | Cell-by-cell technical documentation |
-| `visual_slam_phase2_readme.md` | This file |
-
-**Note:** Phase 2 is completely standalone. It processes the input video from scratch and saves to a separate output directory.
-
----
-
 ## References
 
 - **NetVLAD**: Arandjelovic et al., "NetVLAD: CNN architecture for weakly supervised place recognition" (2016)
