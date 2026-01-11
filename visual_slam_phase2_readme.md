@@ -31,11 +31,11 @@ Reality (walked a square):         Phase 1 output (with drift):
 ┌──────────────┐                   ┌──────────────┐
 │              │                   │              │
 │   START      │                   │   START      │
-│     │        │                   │     │        │
-│     └────┐   │                   │     └────┐   │
-│          │   │                   │          │   │
-│   ┌──────┘   │                   │       ┌──┘   │
-│   │          │                   │       │      │
+│   │ │        │                   │     │        │
+│   │ └────┐   │                   │     └────┐   │
+│   │      │   │                   │   │      │   │
+│   │──────┘   │                   │   │────┌──┘  │
+│              │                   │              │
 │ END=START    │                   │     END      │
 │ (same spot)  │                   │   (gap!)     │
 └──────────────┘                   └──────────────┘
@@ -59,7 +59,7 @@ Reality (walked a square):         Phase 1 output (with drift):
 │                                                                             │
 │  ┌───────────────┐    ┌───────────────┐    ┌───────────────┐               │
 │  │   Keyframe    │    │     Loop      │    │  Pose Graph   │               │
-│  │   Database    │ → │    Closure    │ → │ Optimization  │               │
+│  │   Database    │ → │    Closure    │ →   │ Optimization  │               │
 │  └───────────────┘    └───────────────┘    └───────────────┘               │
 │          │                                                                  │
 │          ▼                                                                  │
@@ -69,7 +69,7 @@ Reality (walked a square):         Phase 1 output (with drift):
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
 
-### The 4 New Components
+### The Key Components
 
 | Component | What It Does | Key Technology |
 |-----------|--------------|----------------|
@@ -271,11 +271,5 @@ All outputs saved to `slam_project_output_phase2/`:
 
 ---
 
-## Quick Start
-
-1. Upload your video to Google Drive as `slam_original_video.MOV`
-2. Open `visual_slam_phase2.ipynb` in Google Colab
-3. Run all cells
-4. Find results in `slam_project_output_phase2/`
 
 **For best loop closure results:** Record a video where you return to the starting point!
